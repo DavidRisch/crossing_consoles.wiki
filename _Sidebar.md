@@ -1,3 +1,5 @@
 * [Home](https://github.com/DavidRisch/crossing_consoles/wiki)
+* [Naming Conventions](https://github.com/DavidRisch/crossing_consoles/blob/master/README.md)
 * [Meeting Minutes](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes)
    * [Meeting Minutes 18.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-18.02)
+   * [Meeting Minutes 19.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-19.02)
