@@ -1,0 +1,1 @@
+All decisions made during Scrum meetings are documented here.
