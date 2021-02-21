@@ -1,0 +1,1 @@
+Class diagrams in UML or data concepts are collected here.
