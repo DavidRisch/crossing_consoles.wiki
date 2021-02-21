@@ -1,0 +1,1 @@
+[[images/uml_communication.png | width=600px]]
