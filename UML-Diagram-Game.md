@@ -1,0 +1,1 @@
+[[images/uml_game.png | width=800px]]
