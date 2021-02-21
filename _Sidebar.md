@@ -1,5 +1,7 @@
 * [Home](https://github.com/DavidRisch/crossing_consoles/wiki)
 * [Naming Conventions](https://github.com/DavidRisch/crossing_consoles/blob/master/README.md)
+* [Software Architecture](https://github.com/DavidRisch/crossing_consoles/wiki/Software-Architecture)
+  * [UML Diagram Communication](https://github.com/DavidRisch/crossing_consoles/wiki/Communication-diagram)
 * [Meeting Minutes](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes)
    * [Meeting Minutes 18.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-18.02)
    * [Meeting Minutes 19.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-19.02)
