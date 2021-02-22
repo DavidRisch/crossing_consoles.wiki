@@ -2,7 +2,7 @@ Movement:
 * The player can move in all four directions.
 * The player cannot move diagonally.
 * Walls cannot be walked through.
-(* The world has no borders, it repeats itself.)
+* (The world has no borders, it repeats itself.)
 
 Health:
 * Health has a fixed upper limit.
