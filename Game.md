@@ -1,0 +1,1 @@
+Documentation of the game is collected here.
