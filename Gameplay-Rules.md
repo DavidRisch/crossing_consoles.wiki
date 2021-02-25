@@ -17,9 +17,8 @@
 ***
 
 **Fighting:**
-* The player attacks into the direction he is looking.
-* The player hits another player if he is in range (e.g. 2 tiles).
-* An attack does damage depending on its range.
+* The player attacks into all directions.
+* The player hits another player if he is in range (e.g. 1 tiles).
 * (_Damage depends on weapon. Weapons can be picked up._)
 
 ***
