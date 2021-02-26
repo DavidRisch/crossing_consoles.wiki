@@ -8,7 +8,5 @@
    * [Meeting Minutes 18.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-18.02)
    * [Meeting Minutes 19.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-19.02)
    * [Meeting Minutes 25.02](https://github.com/DavidRisch/crossing_consoles/wiki/Scrum-Meeting-Minutes-25.02)
-
-
 * [Game](https://github.com/DavidRisch/crossing_consoles/wiki/Game)
    * [Gameplay Rules](https://github.com/DavidRisch/crossing_consoles/wiki/Gameplay-Rules)
