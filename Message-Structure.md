@@ -11,3 +11,5 @@
 | Size in Bytes | 4 | 1 | 2 or 0 | 0 - (2^16-1) | 8 | 4
 
 (Updated: 02.03)
+
+Current implementation of message structure in [Communication Protocol](https://github.com/DavidRisch/crossing_consoles/blob/master/src/communication/ProtocolDefinition.h).
