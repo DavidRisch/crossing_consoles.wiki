@@ -1,4 +1,4 @@
-## Meeting Minutes 25.04 & 26.04
+## Meeting Minutes 25.02 & 26.02
 
 ### Time
 ~17:00 - 17:30
