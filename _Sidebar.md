@@ -2,6 +2,7 @@
 * [Naming Conventions](https://github.com/DavidRisch/crossing_consoles/blob/master/README.md)
 * [Software Architecture](https://github.com/DavidRisch/crossing_consoles/wiki/Software-Architecture)
   * [Network Model](https://github.com/DavidRisch/crossing_consoles/wiki/Network-Model)
+  * [Communication Establishment](https://github.com/DavidRisch/crossing_consoles/wiki/Communication-Establishment)
   * [Message Structure](https://github.com/DavidRisch/crossing_consoles/wiki/Message-Structure)
   * [UML Diagram Communication](https://github.com/DavidRisch/crossing_consoles/wiki/UML-Diagram-Communication)
   * [UML Diagram Game](https://github.com/DavidRisch/crossing_consoles/wiki/UML-Diagram-Game)
