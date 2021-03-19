@@ -11,3 +11,4 @@
    * [Meeting Minutes 02.03 & 09.03](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-02.03-&-09.03)
 * [Game](https://github.com/DavidRisch/crossing_consoles/wiki/Game)
    * [Gameplay Rules](https://github.com/DavidRisch/crossing_consoles/wiki/Gameplay-Rules)
+* [Deploying](https://github.com/DavidRisch/crossing_consoles/wiki/Deploying)
