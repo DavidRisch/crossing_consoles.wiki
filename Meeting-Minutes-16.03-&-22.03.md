@@ -8,8 +8,9 @@ Julian, Martina, David, Anne
 Game presentation and Deadlines
 ### Results
 * Final Game and Communication Protocol presentation is done by letting all members of our course participate in one or multiple games.
-* GOAL: Finish the communication protocol by the end of March.  
-Best case: Game is finished as well.
+* GOAL: Finish the main features of the communication protocol by the end of March.  
+Best case: Game is functional as well.
+* Focus now shifts on game implementation
 
 ### Next Meeting
 30.03
