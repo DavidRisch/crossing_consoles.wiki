@@ -1,4 +1,4 @@
-## Meeting Minutes 16.03 & 23.03
+## Meeting Minutes 16.03 & 22.03
 
 ### Time
 ~12:00 - 12:30
