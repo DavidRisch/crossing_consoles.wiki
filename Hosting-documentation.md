@@ -37,8 +37,9 @@ Place a nodejs script `github_webhook.js` outside of the repository:
 ```nodejs
 // Based on: https://www.digitalocean.com/community/tutorials/how-to-use-node-js-and-github-webhooks-to-keep-remote-projects-in-sync
 
-const secret = '[[redacted]]'
-const build_path='/path/to/crossing_consoles/doc/doxygen/build.sh'
+const secret = 'ur4n2YTEf6ewLGGSoEKPXHV7Uof4xPVNYvfUKzrYyWSzM3LTKs2kQKxmmjTYFCJe'
+const repo_path='/home/david/crossing_consoles/crossing_consoles'
+const build_path=repo_path+'/doc/doxygen/build.sh'
 
 const path = require('path')
 const http = require('http')
@@ -55,6 +56,10 @@ const server = http.createServer((req, res) => {
 
     if (req.headers['x-hub-signature'] === sig) {
       console.log('Signature matches')
+      exec('git pull', {
+        cwd:repo_path
+      })
+      console.log('Pull done')
       exec(build_path)
       console.log('Build done')
     }
@@ -69,6 +74,7 @@ server.listen(
   port,
   hostname,
   () => { console.log(`Server running at http://${hostname}:${port}/`) })
+
 
 ```
 
