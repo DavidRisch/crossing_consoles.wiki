@@ -14,3 +14,4 @@
    * [Meeting Minutes 02.03 & 09.03](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-02.03-&-09.03)
    * [Meeting Minutes 16.03 & 22.03](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-16.03-&-22.03)
 * [Deploying](https://github.com/DavidRisch/crossing_consoles/wiki/Deploying)
+* [Hosting documentation](https://github.com/DavidRisch/crossing_consoles/wiki/Hosting-documentation)
