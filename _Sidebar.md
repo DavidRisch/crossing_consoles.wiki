@@ -6,3 +6,4 @@
    * [Meeting Minutes 02.03 & 09.03](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-02.03-&-09.03)
    * [Meeting Minutes 16.03 & 22.03](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-16.03-&-22.03)
    * [Meeting Minutes 30.03 & 06.04](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-30.03-&-06.04)
+   * [Meeting Minutes 13.04 & 17.04](https://github.com/DavidRisch/crossing_consoles/wiki/Meeting-Minutes-13.04-&-17.04)
