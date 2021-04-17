@@ -11,6 +11,7 @@ Last sprint meeting and feedback
 * Rejected ideas have been deleted from the project's backlog.
 * Software Demo takes place on the 20.04, each of us will present one aspect of the software.  
 Focus on Network Protocol, but ultimately everyone should be able to connect to the `GameServer` and play the game. 
+* This project will be made available under a [GPL3](https://www.gnu.org/licenses/gpl-3.0.en.html) license.
 
 
 
